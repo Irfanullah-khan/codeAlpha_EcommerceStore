@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Store | Product Details</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand"><a href="index.html">ModernStore</a></div>
+    <div class="nav-links">
+      <a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+      <a href="login.html" id="nav-login">Login</a>
+      <a href="#" id="nav-logout" style="display: none;">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container" style="min-height: 60vh;">
+    <a href="index.html" class="btn" style="background: var(--text-muted); width: auto; margin-bottom: 2rem;">&larr; Back</a>
+    <div id="product-details" style="display: flex; gap: 3rem; flex-wrap: wrap;">
+      <div class="loader">Loading product...</div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ModernStore. All rights reserved.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
